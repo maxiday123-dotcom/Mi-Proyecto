@@ -1,3 +1,5 @@
+if (window.gsap && window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger)
+
 
 const cursor=document.querySelector(".cursor")
 
