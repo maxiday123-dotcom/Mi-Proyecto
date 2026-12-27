@@ -322,3 +322,11 @@ a.project img{ height:230px; display:block; }
 a.project .overlay{ position:static; background:none; padding:20px 22px 24px; }
 a.project:hover img{ transform:scale(1.04); }
 @media (max-width:768px){ a.project img{ height:200px; } }
+div.project{ display:block; height:auto; background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); color:white; }
+div.project img{ height:230px; display:block; }
+div.project .overlay{ position:static; background:none; padding:20px 22px 24px; opacity:1; }
+.project-links{ display:flex; flex-wrap:wrap; gap:6px 18px; }
+.project-link{ text-decoration:none; }
+.project-link--admin{ color:#86efac; }
+.project-pin{ display:block; margin-top:6px; font-size:12px; opacity:.6; }
+@media (max-width:768px){ div.project img{ height:200px; } }
