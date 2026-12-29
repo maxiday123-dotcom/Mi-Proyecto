@@ -340,3 +340,6 @@ div.project .overlay{ position:static; background:none; padding:20px 22px 24px; 
 /* Botones "Quiero este proyecto": que el brillo de la tarjeta no tape el clic */
 .card::before{pointer-events:none}
 .service-btn{position:relative;z-index:2}
+#particles, #particles canvas{pointer-events:none}
+#particles canvas{position:absolute!important;inset:0}
+.card{z-index:1}

@@ -14,6 +14,8 @@ document.querySelector(".main-header")
 })
 
 tsParticles.load("particles",{
+fullScreen:{enable:false},
+detectRetina:true,
 particles:{
 number:{value:60},
 color:{value:"#a855f7"},
