@@ -1,3 +1,13 @@
+// Toda la tarjeta de servicio abre WhatsApp (por si algo tapa el botón)
+document.querySelectorAll(".services .card").forEach(card=>{
+  const btn=card.querySelector(".service-btn")
+  if(!btn) return
+  card.addEventListener("click",e=>{
+    if(e.target.closest("a")) return
+    window.open(btn.href,"_blank","noopener")
+  })
+})
+
 if (window.gsap && window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger)
 
 

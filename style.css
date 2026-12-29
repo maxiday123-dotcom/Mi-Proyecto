@@ -343,3 +343,7 @@ div.project .overlay{ position:static; background:none; padding:20px 22px 24px; 
 #particles, #particles canvas{pointer-events:none}
 #particles canvas{position:absolute!important;inset:0}
 .card{z-index:1}
+/* Tarjetas de servicio: sin capa de brillo ni salto al pasar el mouse, toda la tarjeta es clickeable */
+.card::before{display:none!important}
+.services .card:hover{transform:none}
+.services .card{cursor:pointer}
