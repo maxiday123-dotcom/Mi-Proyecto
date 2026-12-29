@@ -336,3 +336,7 @@ div.project .overlay{ position:static; background:none; padding:20px 22px 24px; 
 .promo-tag{display:inline-block;background:#e63946;color:#fff;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;margin:0 0 6px;text-transform:uppercase;letter-spacing:.04em}
 .price-old{text-decoration:line-through;opacity:.6;margin:0;font-size:1rem}
 .price-seo s{opacity:.6}
+
+/* Botones "Quiero este proyecto": que el brillo de la tarjeta no tape el clic */
+.card::before{pointer-events:none}
+.service-btn{position:relative;z-index:2}
