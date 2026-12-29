@@ -330,3 +330,9 @@ div.project .overlay{ position:static; background:none; padding:20px 22px 24px; 
 .project-link--admin{ color:#86efac; }
 .project-pin{ display:block; margin-top:6px; font-size:12px; opacity:.6; }
 @media (max-width:768px){ div.project img{ height:200px; } }
+
+/* Promo de lanzamiento */
+.promo-note{text-align:center;opacity:.8;margin:-8px 0 20px}
+.promo-tag{display:inline-block;background:#e63946;color:#fff;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;margin:0 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.price-old{text-decoration:line-through;opacity:.6;margin:0;font-size:1rem}
+.price-seo s{opacity:.6}
