@@ -10,7 +10,7 @@
 
 <meta name="description" content="Diseño web profesional, ecommerce y landing pages optimizadas para conversión.">
 
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 
@@ -29,8 +29,9 @@
 <nav class="menu">
 <a href="#inicio">Inicio</a>
 <a href="#servicios">Servicios</a>
-<a href="#proyectos">Proyectos</a>
+<a href="#proyectos">Demos</a>
 <a href="#precios">Precios</a>
+<a href="#presupuesto">Presupuesto</a>
 <a href="#contacto">Contacto</a>
 </nav>
 
@@ -94,40 +95,49 @@
 
 <section id="proyectos">
 
-<h2>Proyectos</h2>
+<h2>Demos en vivo</h2>
 
 <p class="section-sub">Proyectos reales funcionando. Entrá y probalos desde tu celu.</p>
 
-<div class="portfolio">
+<div class="demo-filters" role="group" aria-label="Filtrar demos por rubro">
+<button type="button" class="chip active" data-filter="todas">Todas</button>
+<button type="button" class="chip" data-filter="gastronomia">Gastronomía</button>
+<button type="button" class="chip" data-filter="tiendas">Tiendas</button>
+</div>
 
-<a class="project" href="https://hay-previa.vercel.app/" target="_blank" rel="noopener">
-<img src="imagenes/proyecto-hay-previa.jpg" alt="Tienda online de Hay Previa" loading="lazy">
-<div class="overlay">
+<div class="portfolio demos">
+
+<article class="demo-card" data-rubro="tiendas">
+<a class="demo-shot" href="https://hay-previa.vercel.app/" target="_blank" rel="noopener"><img src="imagenes/proyecto-hay-previa.jpg" alt="Tienda online de Hay Previa" loading="lazy"></a>
+<div class="demo-body">
+<span class="rubro-tag">Tienda</span>
 <h3>Hay Previa</h3>
-<p>Tienda de kits de tragos · pedidos, envío por distancia y panel de stock</p>
-<span class="project-link">Ver tienda →</span>
+<p>Tienda de tragos con pedidos online, control de stock y aviso de cada pedido por Telegram.</p>
+<div class="demo-actions"><a class="demo-btn" href="https://hay-previa.vercel.app/" target="_blank" rel="noopener">Ver demo</a></div>
 </div>
-</a>
+</article>
 
-<div class="project">
-<img src="imagenes/proyecto-brioche.jpg" alt="Web de Confitería Brioche" loading="lazy">
-<div class="overlay">
-<h3>Confitería Brioche</h3>
-<p>Panadería · venta por unidad o docena y encargos con fecha</p>
-<span class="project-links"><a class="project-link" href="https://brioche-demo.vercel.app/" target="_blank" rel="noopener">Ver demo →</a><a class="project-link project-link--admin" href="https://brioche-demo.vercel.app/admin/" target="_blank" rel="noopener">Ver panel del local →</a></span>
+<article class="demo-card" data-rubro="gastronomia">
+<a class="demo-shot" href="https://brioche-demo.vercel.app/" target="_blank" rel="noopener"><img src="imagenes/proyecto-brioche.jpg" alt="Web de Confitería Brioche" loading="lazy"></a>
+<div class="demo-body">
+<span class="rubro-tag">Panadería</span>
+<h3>Brioche</h3>
+<p>Panadería con pedidos online por unidad o docena, encargos con fecha y panel de administración.</p>
+<div class="demo-actions"><a class="demo-btn" href="https://brioche-demo.vercel.app/" target="_blank" rel="noopener">Ver demo</a><a class="project-link project-link--admin" href="https://brioche-demo.vercel.app/admin/" target="_blank" rel="noopener">Ver panel del local →</a></div>
 <small class="project-pin">Panel de prueba · PIN 1234</small>
 </div>
-</div>
+</article>
 
-<div class="project">
-<img src="imagenes/proyecto-cafe.jpg" alt="Web de Café del Barrio" loading="lazy">
-<div class="overlay">
+<article class="demo-card" data-rubro="gastronomia">
+<a class="demo-shot" href="https://cafedelbarrio-demo.vercel.app/" target="_blank" rel="noopener"><img src="imagenes/proyecto-cafe.jpg" alt="Web de Café del Barrio" loading="lazy"></a>
+<div class="demo-body">
+<span class="rubro-tag">Cafetería</span>
 <h3>Café del Barrio</h3>
-<p>Cafetería · carta online, pedidos y cuentas por mesa con QR</p>
-<span class="project-links"><a class="project-link" href="https://cafedelbarrio-demo.vercel.app/" target="_blank" rel="noopener">Ver demo →</a><a class="project-link project-link--admin" href="https://cafedelbarrio-demo.vercel.app/admin/" target="_blank" rel="noopener">Ver panel del local →</a></span>
+<p>Cafetería con mesas y QR, pedidos online e impresión de ticket para la cocina.</p>
+<div class="demo-actions"><a class="demo-btn" href="https://cafedelbarrio-demo.vercel.app/" target="_blank" rel="noopener">Ver demo</a><a class="project-link project-link--admin" href="https://cafedelbarrio-demo.vercel.app/admin/" target="_blank" rel="noopener">Ver panel del local →</a></div>
 <small class="project-pin">Panel de prueba · PIN 1234</small>
 </div>
-</div>
+</article>
 
 </div>
 
@@ -170,6 +180,45 @@
 
 </section>
 
+<section id="presupuesto">
+
+<h2>Estimá tu presupuesto</h2>
+<p class="section-sub">Elegí un plan y sumá lo que necesitás. El total se actualiza al instante.</p>
+
+<!-- PRECIOS DEL ESTIMADOR: son estimados. Para cambiarlos, editá los value (en pesos) acá
+     y, si querés, el texto visible. El cálculo se hace en script.js leyendo estos value. -->
+<form class="estimator" id="estimador" onsubmit="return false">
+
+<fieldset class="est-group">
+<legend>1. Plan base</legend>
+<label class="est-option"><input type="radio" name="plan" value="200000" data-nombre="Landing" checked><span class="est-name">Landing</span><span class="est-price">$200.000</span></label>
+<label class="est-option"><input type="radio" name="plan" value="300000" data-nombre="Web Profesional"><span class="est-name">Web Profesional</span><span class="est-price">$300.000</span></label>
+<label class="est-option"><input type="radio" name="plan" value="500000" data-nombre="Ecommerce"><span class="est-name">Ecommerce</span><span class="est-price">$500.000</span></label>
+</fieldset>
+
+<fieldset class="est-group">
+<legend>2. Extras (opcionales)</legend>
+<!-- Precios de extras ESTIMADOS (cobro único). Cambiá value y el texto $ si hace falta. -->
+<label class="est-option"><input type="checkbox" name="extra" value="80000" data-nombre="Pedidos online con carrito y WhatsApp"><span class="est-name">Pedidos online con carrito y WhatsApp</span><span class="est-price">+$80.000</span></label>
+<label class="est-option"><input type="checkbox" name="extra" value="120000" data-nombre="Panel de administración (stock, precios, fotos)"><span class="est-name">Panel de administración (stock, precios, fotos)</span><span class="est-price">+$120.000</span></label>
+<label class="est-option"><input type="checkbox" name="extra" value="90000" data-nombre="Reserva de turnos"><span class="est-name">Reserva de turnos</span><span class="est-price">+$90.000</span></label>
+<label class="est-option"><input type="checkbox" name="extra" value="40000" data-nombre="Aviso de pedidos por Telegram"><span class="est-name">Aviso de pedidos por Telegram</span><span class="est-price">+$40.000</span></label>
+<!-- SEO mensual ESTIMADO: se muestra aparte como costo por mes, no se suma al total único. -->
+<label class="est-option est-monthly"><input type="checkbox" name="mensual" value="50000" data-nombre="SEO mensual"><span class="est-name">SEO mensual</span><span class="est-price">$50.000/mes</span></label>
+</fieldset>
+
+<div class="est-total">
+<p class="est-label">Total estimado</p>
+<p class="est-amount" id="est-total" aria-live="polite">$200.000</p>
+<p class="est-month" id="est-mensual" hidden>+ $50.000 por mes de SEO</p>
+<p class="est-note">Precio estimado, el final se confirma al charlar el proyecto.</p>
+<a class="cta-btn est-btn" id="est-wa" href="https://wa.me/5491140304782" target="_blank" rel="noopener">Enviar presupuesto por WhatsApp</a>
+</div>
+
+</form>
+
+</section>
+
 
 <section id="como">
 
@@ -205,7 +254,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
 
-<script src="script.js"></script>
+<script src="script.js?v=4"></script>
 <a href="https://wa.me/5491140304782" class="whatsapp" target="_blank" rel="noopener" aria-label="Escribime por WhatsApp">
 💬
 </a>

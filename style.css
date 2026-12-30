@@ -347,3 +347,47 @@ div.project .overlay{ position:static; background:none; padding:20px 22px 24px; 
 .card::before{display:none!important}
 .services .card:hover{transform:none}
 .services .card{cursor:pointer}
+
+/* ---- Demos en vivo ---- */
+.demo-filters{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 auto 34px}
+.chip{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.15);color:white;padding:8px 20px;border-radius:999px;font-weight:600;font-size:14px;cursor:pointer;transition:.25s}
+.chip:hover{border-color:#a855f7}
+.chip.active{background:linear-gradient(90deg,#a855f7,#7e22ce);border-color:transparent}
+.demo-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.demo-card:hover{border-color:#a855f7}
+.demo-card.oculto{display:none}
+.demo-shot{display:block;overflow:hidden;height:230px}
+.demo-shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:.4s}
+.demo-card:hover .demo-shot img{transform:scale(1.04)}
+.demo-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.demo-body p{font-size:14px;opacity:.85;flex:1}
+.rubro-tag{align-self:flex-start;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#d8b4fe;background:rgba(168,85,247,.15);border:1px solid rgba(168,85,247,.4);padding:3px 10px;border-radius:999px}
+.demo-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:4px}
+.demo-actions .project-link{margin-top:0}
+.demo-btn{display:inline-block;padding:10px 24px;border-radius:30px;background:linear-gradient(90deg,#a855f7,#7e22ce);color:white;text-decoration:none;font-weight:600;font-size:14px;transition:.25s}
+.demo-btn:hover{transform:scale(1.05)}
+
+/* ---- Estimá tu presupuesto ---- */
+.estimator{max-width:980px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.est-group{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.04);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.est-group legend{font-weight:700;padding:0 8px;color:#d8b4fe}
+.est-option{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.08);cursor:pointer;transition:.2s}
+.est-option:hover{border-color:#a855f7}
+.est-option:has(input:checked){border-color:#a855f7;background:rgba(168,85,247,.12)}
+.est-option input{accent-color:#a855f7;width:18px;height:18px;flex-shrink:0}
+.est-name{flex:1;font-size:15px;min-width:0}
+.est-price{font-weight:700;white-space:nowrap;font-size:14px}
+.est-monthly .est-price{color:#86efac}
+.est-total{grid-column:1/-1;text-align:center;background:rgba(255,255,255,.04);border:1px solid #a855f7;border-radius:20px;padding:30px 24px}
+.est-label{opacity:.8;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.est-amount{font-size:44px;font-weight:800;margin:6px 0;background:linear-gradient(180deg,#d8b4fe,#a855f7);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.est-month{color:#86efac;font-weight:600}
+.est-note{font-size:13px;opacity:.65;margin-top:8px}
+.est-btn{margin-top:22px}
+@media (max-width:768px){
+  .estimator{grid-template-columns:1fr}
+  .est-group{padding:18px 14px}
+  .est-amount{font-size:36px}
+  .demo-shot{height:200px}
+  .est-btn{padding:14px 26px}
+}
